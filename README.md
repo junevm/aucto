@@ -20,7 +20,7 @@
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/a0v0/aucto.git
+git clone https://github.com/junevm/aucto.git
 ```
 
 2. After cloning the project, run this command to install dependecies:
